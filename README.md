@@ -48,6 +48,7 @@
 - **Themes.** 15 themes and a custom one with your own colors, corner radius and panel spacing.
 - **Settings made for people.** The settings that matter are at hand, with search. The full technical list is still there if you need it.
 - **Its own interface.** Floating panels, a title bar with an action search and quick buttons, and a loading screen with the logo.
+- **A real terminal.** PowerShell or CMD, with Ctrl+Ñ or the title bar button. Closing Clomiusam closes everything you started in it.
 - **Extensions** from Open VSX.
 - **Free, with telemetry off.**
 
@@ -68,7 +69,6 @@ Clomiusam is in **preview**.
 Coming next:
 - Claude Code built in, with a diff of every change before it's applied.
 - Detection of changes made outside the editor.
-- A real terminal.
 - Tasks and debugging.
 - A Windows ARM64 build.
 

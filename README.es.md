@@ -48,6 +48,7 @@
 - **Temas:** 15 temas y uno personalizado con tus colores, redondeo y separación de paneles.
 - **Ajustes pensados para personas.** Lo importante a mano y con buscador. La lista técnica completa sigue ahí para quien la necesite.
 - **Interfaz propia:** paneles flotantes, barra superior con buscador de acciones y accesos rápidos, y pantalla de carga con el logo.
+- **Terminal de verdad:** PowerShell o CMD, con Ctrl+Ñ o el botón de la barra superior. Al cerrar Clomiusam se cierra todo lo que abriste en ella.
 - **Extensiones** desde Open VSX.
 - **Gratis y con la telemetría apagada.**
 
@@ -68,7 +69,6 @@ Clomiusam está en **vista previa**.
 Próximamente:
 - Claude Code integrado, con un diff de cada cambio antes de aplicarlo.
 - Detección de cambios hechos fuera del editor.
-- Terminal real.
 - Tareas y depuración.
 - Versión para Windows ARM64.
 

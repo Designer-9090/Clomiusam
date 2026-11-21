@@ -1,16 +1,16 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "date": "2026-11-22",
     "minimum": "0.0.0",
     "notes": {
-        "es": "Abrir carpeta usa el selector de Windows y empieza en C:. Las carpetas recientes se abren en la misma ventana.",
-        "en": "Open Folder uses the Windows picker and starts at C:. Recent folders open in the same window."
+        "es": "Terminal real (PowerShell y CMD) con Ctrl+Ñ o el botón de la barra superior. Abrir carpeta usa el selector de Windows y empieza en C:.",
+        "en": "A real terminal (PowerShell and CMD) with Ctrl+Ñ or the title bar button. Open Folder uses the Windows picker and starts at C:."
     },
     "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
     "downloads": {
-        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1/Clomiusam-0.1.1-x64-setup.exe"
+        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.2/Clomiusam-0.1.2-x64-setup.exe"
     },
     "sha256": {
-        "x64": "69d2afef1a040c1cf79243d7d5f9c6daff2a245b4abd7d9c3275d9ba05a9e012"
+        "x64": "558c0a7bb9a179b7b7c1cc337606a9b7f5084bfee1224bc01cbd2440845f2091"
     }
 }
