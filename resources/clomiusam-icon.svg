@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-labelledby="clm-title">
+  <title id="clm-title">Clomiusam</title>
+  <g id="clomiusam-symbol">
+    <path fill="#2F2799" d="M0 52L0 12L12 0L12 64Z"/>
+    <path fill="#7857FF" d="M0 12L12 0L52 0L64 12Z"/>
+    <path fill="#4338CA" d="M52 0L64 12L64 52L52 64Z"/>
+    <path fill="#9478FF" d="M64 52L52 64L32 64L20 52Z"/>
+    <path fill="#4E3DD8" d="M20 32L32 20L32 64L20 52Z"/>
+    <path fill="#C4B2FF" d="M20 32L32 20L44 20L32 32Z"/>
+    <path fill="#8A6CFF" d="M32 32L44 20L44 44L32 44Z"/>
+  </g>
+</svg>

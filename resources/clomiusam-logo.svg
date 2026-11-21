@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360.5 64" width="1442" height="256" color="#14112A" role="img" aria-labelledby="clm-title">
+  <title id="clm-title">Clomiusam</title>
+  <defs>
+    <linearGradient id="clm-g1" gradientUnits="userSpaceOnUse" x1="6" y1="64" x2="6" y2="0"><stop offset="0" stop-color="#433BA3"/><stop offset=".7" stop-color="#2F2799"/><stop offset="1" stop-color="#262077"/></linearGradient>
+    <linearGradient id="clm-g2" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="64" y2="6"><stop offset="0" stop-color="#8467FF"/><stop offset=".7" stop-color="#7857FF"/><stop offset="1" stop-color="#5C44C3"/></linearGradient>
+    <linearGradient id="clm-g3" gradientUnits="userSpaceOnUse" x1="58" y1="0" x2="58" y2="64"><stop offset="0" stop-color="#554BCF"/><stop offset=".7" stop-color="#4338CA"/><stop offset="1" stop-color="#352C9C"/></linearGradient>
+    <linearGradient id="clm-g4" gradientUnits="userSpaceOnUse" x1="64" y1="58" x2="20" y2="58"><stop offset="0" stop-color="#9E84FF"/><stop offset=".7" stop-color="#9478FF"/><stop offset="1" stop-color="#725CC3"/></linearGradient>
+    <linearGradient id="clm-g5" gradientUnits="userSpaceOnUse" x1="26" y1="64" x2="26" y2="20"><stop offset="0" stop-color="#5F4FDC"/><stop offset=".7" stop-color="#4E3DD8"/><stop offset="1" stop-color="#3D30A6"/></linearGradient>
+    <linearGradient id="clm-g6" gradientUnits="userSpaceOnUse" x1="20" y1="26" x2="44" y2="26"><stop offset="0" stop-color="#C9B8FF"/><stop offset=".7" stop-color="#C4B2FF"/><stop offset="1" stop-color="#C4B2FF"/></linearGradient>
+    <linearGradient id="clm-g7" gradientUnits="userSpaceOnUse" x1="38" y1="20" x2="38" y2="44"><stop offset="0" stop-color="#957AFF"/><stop offset=".7" stop-color="#8A6CFF"/><stop offset="1" stop-color="#8A6CFF"/></linearGradient>
+  </defs>
+  <g id="clomiusam-symbol">
+    <path fill="url(#clm-g1)" d="M0 52L0 12L12 0L12 64Z"/>
+    <path fill="url(#clm-g2)" d="M0 12L12 0L52 0L64 12Z"/>
+    <path fill="url(#clm-g3)" d="M52 0L64 12L64 52L52 64Z"/>
+    <path fill="url(#clm-g4)" d="M64 52L52 64L32 64L20 52Z"/>
+    <path fill="url(#clm-g5)" d="M20 32L32 20L32 64L20 52Z"/>
+    <path fill="url(#clm-g6)" d="M20 32L32 20L44 20L32 32Z"/>
+    <path fill="url(#clm-g7)" d="M32 32L44 20L44 44L32 44Z"/>
+  </g>
+  <path id="clomiusam-wordmark" fill="currentColor" d="M97 12L105 12L105 18L97 18ZM97 46L105 46L105 52L97 52ZM86 23L92 23L92 41L86 41ZM86 23L97 12L99.49 18L92 25.49ZM110 25.49L102.51 18L105 12L116 23ZM92 38.51L99.49 46L97 52L86 41ZM116 41L105 52L102.51 46L110 38.51ZM110 23L116 23L116 25.49L110 25.49ZM110 38.51L116 38.51L116 41L110 41ZM123 12L129 12L129 52L123 52ZM143.5 24L153.5 24L153.5 30L143.5 30ZM143.5 46L153.5 46L153.5 52L143.5 52ZM135.5 32L141.5 32L141.5 44L135.5 44ZM155.5 32L161.5 32L161.5 44L155.5 44ZM135.5 32L143.5 24L145.99 30L141.5 34.49ZM155.5 34.49L151.01 30L153.5 24L161.5 32ZM141.5 41.51L145.99 46L143.5 52L135.5 44ZM161.5 44L153.5 52L151.01 46L155.5 41.51ZM168 24L202 24L202 30L168 30ZM168 24L174 24L174 52L168 52ZM204 32L210 32L210 52L204 52ZM204 34.49L199.51 30L202 24L210 32ZM186 24L192 24L192 52L186 52ZM181.51 30L186 30L186 34.49ZM217 24L223 24L223 52L217 52ZM216.5 12L223.5 12L223.5 19L216.5 19ZM238 46L254 46L254 52L238 52ZM230 24L236 24L236 44L230 44ZM248 24L254 24L254 52L248 52ZM236 41.51L240.49 46L238 52L230 44ZM266 24L282 24L282 30L266 30ZM266 35L276 35L276 41L266 41ZM260 30L266 30L266 35L260 35ZM260 30L266 24L268.49 30L266 32.49ZM266 32.51L268.49 35L266 41L260 35ZM266 35L276 35L276 41L266 41ZM260 46L276 46L276 52L260 52ZM276 41L282 41L282 46L276 46ZM276 43.49L273.51 41L276 35L282 41ZM282 46L276 52L273.51 46L276 43.51ZM291 24L304 24L304 30L291 30ZM306 32L312 32L312 52L306 52ZM306 34.49L301.51 30L304 24L312 32ZM294 35L312 35L312 41L294 41ZM294 46L312 46L312 52L294 52ZM288 41L294 41L294 46L288 46ZM288 41L294 35L296.49 41L294 43.49ZM294 43.51L296.49 46L294 52L288 46ZM318.5 24L352.5 24L352.5 30L318.5 30ZM318.5 24L324.5 24L324.5 52L318.5 52ZM354.5 32L360.5 32L360.5 52L354.5 52ZM354.5 34.49L350.01 30L352.5 24L360.5 32ZM336.5 24L342.5 24L342.5 52L336.5 52ZM332.01 30L336.5 30L336.5 34.49Z"/>
+</svg>
