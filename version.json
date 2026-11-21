@@ -1,16 +1,16 @@
 {
-    "version": "0.1.0",
-    "date": "2026-11-21",
+    "version": "0.1.1",
+    "date": "2026-11-22",
     "minimum": "0.0.0",
     "notes": {
-        "es": "Primera versión de Clomiusam.",
-        "en": "First Clomiusam release."
+        "es": "Abrir carpeta usa el selector de Windows y empieza en C:. Las carpetas recientes se abren en la misma ventana.",
+        "en": "Open Folder uses the Windows picker and starts at C:. Recent folders open in the same window."
     },
     "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
     "downloads": {
-        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.0/Clomiusam-0.1.0-x64-setup.exe"
+        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1/Clomiusam-0.1.1-x64-setup.exe"
     },
     "sha256": {
-        "x64": "e63ff4d716b4223a579991ff41fbee857d598cec97570e775fcfa5d18ac8d629"
+        "x64": "69d2afef1a040c1cf79243d7d5f9c6daff2a245b4abd7d9c3275d9ba05a9e012"
     }
 }
