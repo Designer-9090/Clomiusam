@@ -1,0 +1,16 @@
+{
+    "version": "0.1.0",
+    "date": "2026-11-21",
+    "minimum": "0.0.0",
+    "notes": {
+        "es": "Primera versión de Clomiusam.",
+        "en": "First Clomiusam release."
+    },
+    "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
+    "downloads": {
+        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.0/Clomiusam-0.1.0-x64-setup.exe"
+    },
+    "sha256": {
+        "x64": "e63ff4d716b4223a579991ff41fbee857d598cec97570e775fcfa5d18ac8d629"
+    }
+}

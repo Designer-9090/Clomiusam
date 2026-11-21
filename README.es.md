@@ -53,7 +53,9 @@
 
 ## Descargar
 
-Descarga la última versión desde **[Releases](../../releases)**, descomprímela y abre `Clomiusam.exe`.
+Descarga el instalador (`Clomiusam-<versión>-x64-setup.exe`) desde **[Releases](../../releases)** y ábrelo. Se instala solo para tu usuario, sin pedir permisos de administrador, y se desinstala desde la Configuración de Windows.
+
+**Actualizaciones:** al abrir Clomiusam se comprueba una sola vez si hay una versión nueva y, si la hay, te avisa con un botón para descargarla. Clomiusam no deja nada funcionando en segundo plano: ni servicios, ni tareas programadas, ni inicio automático. Puedes desactivar la comprobación en *Ajustes → Inicio* o hacerla cuando quieras desde *Ayuda → Buscar actualizaciones*.
 
 Requisitos:
 - Windows 10 u 11 (x64).

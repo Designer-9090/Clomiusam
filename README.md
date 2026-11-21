@@ -53,7 +53,9 @@
 
 ## Download
 
-Download the latest version from **[Releases](../../releases)**, unzip it and open `Clomiusam.exe`.
+Download the installer (`Clomiusam-<version>-x64-setup.exe`) from **[Releases](../../releases)** and run it. It installs for your user only, without administrator rights, and can be uninstalled from Windows Settings.
+
+**Updates:** when you open Clomiusam it checks once for a new version and, if there is one, shows a notice with a download button. Clomiusam leaves nothing running in the background: no services, no scheduled tasks, no autostart. You can turn the check off in *Settings → Startup* or run it any time from *Help → Check for updates*.
 
 Requirements:
 - Windows 10 or 11 (x64).
