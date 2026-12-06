@@ -1,18 +1,18 @@
 {
-    "version": "0.1.9",
+    "version": "0.1.15",
     "date": "2026-12-06",
     "minimum": "0.0.0",
     "notes": {
-        "es": "Barra de título propia, visores de Word y SVG, colores de código, marcas de Git en el margen, nuevo panel de Git y repositorios privados de GitHub.",
-        "en": "Its own title bar, Word and SVG viewers, code colors, Git marks in the gutter, a new Git panel and private GitHub repositories."
+        "es": "Claude Code en su propio panel y zona de uso y créditos (tokens y coste de la sesión, del día y del mes). Git en el explorador como en VS Code, push y pull con tu cuenta de GitHub, deshacer un commit sin subir y arreglo de una pestaña vacía al reabrir.",
+        "en": "Claude Code in its own panel and a usage and credits area (tokens and cost for the session, the day and the month). Git in the explorer as in VS Code, push and pull with your GitHub account, undo a commit you haven't pushed, and a fix for an empty tab after reopening."
     },
     "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
     "downloads": {
-        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.9/Clomiusam-0.1.9-x64-setup.exe",
-        "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.9/Clomiusam-0.1.9-x64-portable.zip"
+        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.15/Clomiusam-0.1.15-x64-setup.exe",
+        "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.15/Clomiusam-0.1.15-x64-portable.zip"
     },
     "sha256": {
-        "x64": "7e0d3da1fdc3cb68f649ba530da4f07d904fc1b7c7cda318f6a6badcfeff978c",
-        "x64-portable": "0363d5fbd9c93ba0c8e27a4110598d1e647986119fa5b2187ecd61f39ed7a693"
+        "x64": "c24b51d5b54b218b42405af5fda8326fe35d42dc710d8f655ad6eda937b5e907",
+        "x64-portable": "6b778091aed6e3feefe04db23de6417540e56856f13be03a6c0d8db9402ab323"
     }
 }

@@ -7,7 +7,8 @@
 
 <p align="center">
   <b>The code editor by Distamus.</b><br>
-  A native Windows app: fast, in your language and made your way.
+  A native Windows app: fast, in your language and made your way.<br>
+  <sub>Latest version: <b>0.1.15</b> · <a href="../../releases/latest">Download</a></sub>
 </p>
 
 <p align="center">
@@ -15,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="../../releases/latest"><img alt="Version 0.1.15" src="https://img.shields.io/badge/version-0.1.15-7857FF"></a>
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-7857FF">
   <img alt="Status: preview" src="https://img.shields.io/badge/status-preview-B8A2FF">
   <img alt="Free" src="https://img.shields.io/badge/price-free-4338CA">
@@ -40,6 +42,15 @@
 | --- | --- |
 | ![About Clomiusam](docs/screenshots/acerca-de.png) | ![The Clomiusam logo filling in while loading](docs/screenshots/carga.png) |
 
+## New in 0.1.15
+
+- **Claude Code in its own panel.** Anthropic's coding agent, the real tool, in a panel with its own icon in the side bar (Ctrl+Esc). If you don't have it yet, Clomiusam offers to install it.
+- **Usage and credits.** Tokens and cost for the session, the day and the month, the last 7 days and the models used, in a panel and summarized in the status bar. It's worked out on your computer from Claude Code's own logs; nothing is sent anywhere.
+- **Git as in VS Code.** The explorer marks each file with its state (U new, M modified, A added, D deleted) in Git's colors, and folders with changes get a dot.
+- **Push and pull that don't get stuck.** They use the GitHub account you connected in Clomiusam, without asking for passwords or picking up old Windows credentials.
+- **Undo a commit you haven't pushed** without losing its changes, plus a clear notice of commits that aren't on GitHub yet.
+- **The GitHub tab shows which repository your project is connected to**, and whether it's up to date.
+
 ## Features
 
 - **Native desktop app.** Clomiusam opens in its own window with its own icon, no browser involved. Its core is written in Rust and is under 1 MB.
@@ -49,7 +60,9 @@
 - **Settings made for people.** The settings that matter are at hand, with search. The full technical list is still there if you need it.
 - **Its own interface.** Floating panels, a title bar with an action search and quick buttons, and a loading screen with the logo. The Windows title bar is gone: minimize, maximize and close live in Clomiusam's own bar, as in modern editors.
 - **Code in color.** Syntax highlighting for 48 languages, built in.
-- **Git and GitHub built in.** A redesigned panel to commit, switch branches, sync and browse history. The editor gutter marks added lines in green, changed lines in blue and deleted lines in red. Connect your GitHub account to see, clone and link your repositories, private ones included.
+- **Claude Code built in.** In its own panel, which you can move to either side bar, with the session's usage always in view.
+- **Usage and credits.** How much you've used today, this session and this month, in tokens and estimated cost.
+- **Git and GitHub built in.** A redesigned panel to commit, switch branches, sync and browse history. The explorer and the editor gutter show what changed, in Git's colors. Connect your GitHub account to see, clone and link your repositories, private ones included.
 - **File viewers.** Open Word documents (.docx) as pages, with search and zoom, and SVG files as images, with a button to edit their code side by side.
 - **A real terminal.** PowerShell or CMD, with Ctrl+Ñ or the title bar button. Closing Clomiusam closes everything you started in it.
 - **Extensions** from Open VSX.
@@ -70,8 +83,8 @@ Requirements:
 Clomiusam is in **preview**.
 
 Coming next:
-- **AI panels.** Claude Code, Codex and Gemini CLI, each in its own panel that you can place in the side bar. With a diff of every change before it's applied.
-- **Usage credits.** Tokens and cost for the current session plus the day's total, in a panel and summarized in the status bar.
+- **More AI panels.** Codex and Gemini CLI, like Claude Code, with their usage in the same credits area.
+- A diff of every AI change before it's applied.
 - Detection of changes made outside the editor.
 - Tasks and debugging.
 - A Windows ARM64 build.
