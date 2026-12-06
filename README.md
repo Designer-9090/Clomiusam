@@ -47,7 +47,10 @@
 - **Spanish by default.** No language pack to install.
 - **Themes.** 15 themes and a custom one with your own colors, corner radius and panel spacing.
 - **Settings made for people.** The settings that matter are at hand, with search. The full technical list is still there if you need it.
-- **Its own interface.** Floating panels, a title bar with an action search and quick buttons, and a loading screen with the logo.
+- **Its own interface.** Floating panels, a title bar with an action search and quick buttons, and a loading screen with the logo. The Windows title bar is gone: minimize, maximize and close live in Clomiusam's own bar, as in modern editors.
+- **Code in color.** Syntax highlighting for 48 languages, built in.
+- **Git and GitHub built in.** A redesigned panel to commit, switch branches, sync and browse history. The editor gutter marks added lines in green, changed lines in blue and deleted lines in red. Connect your GitHub account to see, clone and link your repositories, private ones included.
+- **File viewers.** Open Word documents (.docx) as pages, with search and zoom, and SVG files as images, with a button to edit their code side by side.
 - **A real terminal.** PowerShell or CMD, with Ctrl+Ñ or the title bar button. Closing Clomiusam closes everything you started in it.
 - **Extensions** from Open VSX.
 - **Free, with telemetry off.**
@@ -67,7 +70,8 @@ Requirements:
 Clomiusam is in **preview**.
 
 Coming next:
-- Claude Code built in, with a diff of every change before it's applied.
+- **AI panels.** Claude Code, Codex and Gemini CLI, each in its own panel that you can place in the side bar. With a diff of every change before it's applied.
+- **Usage credits.** Tokens and cost for the current session plus the day's total, in a panel and summarized in the status bar.
 - Detection of changes made outside the editor.
 - Tasks and debugging.
 - A Windows ARM64 build.

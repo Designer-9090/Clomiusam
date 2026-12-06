@@ -47,7 +47,10 @@
 - **En español** desde el primer arranque, sin instalar nada.
 - **Temas:** 15 temas y uno personalizado con tus colores, redondeo y separación de paneles.
 - **Ajustes pensados para personas.** Lo importante a mano y con buscador. La lista técnica completa sigue ahí para quien la necesite.
-- **Interfaz propia:** paneles flotantes, barra superior con buscador de acciones y accesos rápidos, y pantalla de carga con el logo.
+- **Interfaz propia:** paneles flotantes, barra superior con buscador de acciones y accesos rápidos, y pantalla de carga con el logo. La barra de título de Windows ya no está: minimizar, maximizar y cerrar viven en la barra de Clomiusam, como en los editores modernos.
+- **Código en color:** resaltado de sintaxis para 48 lenguajes, incluido de serie.
+- **Git y GitHub integrados:** un panel rediseñado para hacer commits, cambiar de rama, sincronizar y ver el historial. El margen del editor marca en verde lo añadido, en azul lo cambiado y en rojo lo borrado. Conecta tu cuenta de GitHub para ver, clonar y enlazar tus repositorios, también los privados.
+- **Visores de archivos:** abre documentos de Word (.docx) como páginas, con buscador y zoom, e imágenes SVG como imagen, con un botón para editar su código al lado.
 - **Terminal de verdad:** PowerShell o CMD, con Ctrl+Ñ o el botón de la barra superior. Al cerrar Clomiusam se cierra todo lo que abriste en ella.
 - **Extensiones** desde Open VSX.
 - **Gratis y con la telemetría apagada.**
@@ -67,7 +70,8 @@ Requisitos:
 Clomiusam está en **vista previa**.
 
 Próximamente:
-- Claude Code integrado, con un diff de cada cambio antes de aplicarlo.
+- **Paneles de IA:** Claude Code, Codex y Gemini CLI, cada uno en su propio panel que puedes colocar en la barra lateral. Con un diff de cada cambio antes de aplicarlo.
+- **Zona de uso de créditos:** los tokens y el coste de la sesión actual y el total del día, en un panel y resumidos en la barra de estado.
 - Detección de cambios hechos fuera del editor.
 - Tareas y depuración.
 - Versión para Windows ARM64.

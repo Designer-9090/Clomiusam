@@ -1,16 +1,18 @@
 {
-    "version": "0.1.2",
-    "date": "2026-11-22",
+    "version": "0.1.9",
+    "date": "2026-12-06",
     "minimum": "0.0.0",
     "notes": {
-        "es": "Terminal real (PowerShell y CMD) con Ctrl+Ñ o el botón de la barra superior. Abrir carpeta usa el selector de Windows y empieza en C:.",
-        "en": "A real terminal (PowerShell and CMD) with Ctrl+Ñ or the title bar button. Open Folder uses the Windows picker and starts at C:."
+        "es": "Barra de título propia, visores de Word y SVG, colores de código, marcas de Git en el margen, nuevo panel de Git y repositorios privados de GitHub.",
+        "en": "Its own title bar, Word and SVG viewers, code colors, Git marks in the gutter, a new Git panel and private GitHub repositories."
     },
     "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
     "downloads": {
-        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.2/Clomiusam-0.1.2-x64-setup.exe"
+        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.9/Clomiusam-0.1.9-x64-setup.exe",
+        "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.9/Clomiusam-0.1.9-x64-portable.zip"
     },
     "sha256": {
-        "x64": "558c0a7bb9a179b7b7c1cc337606a9b7f5084bfee1224bc01cbd2440845f2091"
+        "x64": "7e0d3da1fdc3cb68f649ba530da4f07d904fc1b7c7cda318f6a6badcfeff978c",
+        "x64-portable": "0363d5fbd9c93ba0c8e27a4110598d1e647986119fa5b2187ecd61f39ed7a693"
     }
 }
