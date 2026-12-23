@@ -8,7 +8,8 @@
 <p align="center">
   <b>The code editor by Distamus.</b><br>
   A native Windows app: fast, in your language and made your way.<br>
-  <sub>Latest version: <b>0.1.15</b> · <a href="../../releases/latest">Download</a></sub>
+  <sub>Latest version: <b>0.1.17</b> · <a href="../../releases/latest">Download</a><br>
+  Website: <a href="https://clomiusam.vercel.app/">clomiusam.vercel.app</a></sub>
 </p>
 
 <p align="center">
@@ -16,66 +17,87 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Version 0.1.15" src="https://img.shields.io/badge/version-0.1.15-7857FF"></a>
-  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-7857FF">
+  <a href="../../releases/latest"><img alt="Version 0.1.17" src="https://img.shields.io/badge/version-0.1.17-7857FF"></a>
+  <img alt="Windows x64 and ARM64" src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-7857FF">
   <img alt="Status: preview" src="https://img.shields.io/badge/status-preview-B8A2FF">
   <img alt="Free" src="https://img.shields.io/badge/price-free-4338CA">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/portada.webp" alt="The Clomiusam icon, open in a taskbar" width="860">
 </p>
 
 ---
 
 ## Screenshots
 
-| Welcome | Settings and themes |
+**Run a file**
+
+![A Python program and its output in the run panel](docs/screenshots/ejecutar.webp)
+
+| Extensions from Open VSX | Settings and themes |
 | --- | --- |
-| ![Clomiusam welcome page](docs/screenshots/bienvenida.png) | ![Settings with the gallery of 15 themes](docs/screenshots/ajustes-temas.png) |
+| ![The Claude Code page in the extensions section](docs/screenshots/extensiones.webp) | ![Settings with the theme gallery](docs/screenshots/ajustes.webp) |
 
-| Light theme (Clomiusam Alba) | Thalassia theme |
+| Your own theme | Keyboard shortcuts (Clomiusam Alba theme) |
 | --- | --- |
-| ![Clomiusam with the light Alba theme](docs/screenshots/tema-claro-alba.png) | ![Settings with the Thalassia theme](docs/screenshots/tema-thalassia.png) |
+| ![A custom theme in green and amber](docs/screenshots/propio.webp) | ![The list of keyboard shortcuts, in a light theme](docs/screenshots/atajos.webp) |
 
-| Command palette | Keyboard shortcuts |
+| Git and GitHub (Thalassia theme) | Checkpoints (Hanami theme) |
 | --- | --- |
-| ![Command palette searching for a theme](docs/screenshots/paleta-de-comandos.png) | ![Keyboard shortcuts](docs/screenshots/metodos-abreviados.png) |
+| ![The Git panel with a pending change](docs/screenshots/git.webp) | ![A saved checkpoint with its Compare and Restore buttons](docs/screenshots/puntos.webp) |
 
-| About | Loading screen |
+| Terminal | Command palette |
 | --- | --- |
-| ![About Clomiusam](docs/screenshots/acerca-de.png) | ![The Clomiusam logo filling in while loading](docs/screenshots/carga.png) |
+| ![PowerShell inside Clomiusam](docs/screenshots/terminal.webp) | ![Command palette searching for a theme](docs/screenshots/paleta.webp) |
 
-## New in 0.1.15
+## New in 0.1.17
 
-- **Claude Code in its own panel.** Anthropic's coding agent, the real tool, in a panel with its own icon in the side bar (Ctrl+Esc). If you don't have it yet, Clomiusam offers to install it.
-- **Usage and credits.** Tokens and cost for the session, the day and the month, the last 7 days and the models used, in a panel and summarized in the status bar. It's worked out on your computer from Claude Code's own logs; nothing is sent anywhere.
-- **Git as in VS Code.** The explorer marks each file with its state (U new, M modified, A added, D deleted) in Git's colors, and folders with changes get a dot.
-- **Push and pull that don't get stuck.** They use the GitHub account you connected in Clomiusam, without asking for passwords or picking up old Windows credentials.
-- **Undo a commit you haven't pushed** without losing its changes, plus a clear notice of commits that aren't on GitHub yet.
-- **The GitHub tab shows which repository your project is connected to**, and whether it's up to date.
+- **Extensions with their own page.** Search Open VSX and check the description, version, downloads and license before you install.
+- **Claude Code, through Anthropic's official extension.** Install it from the extensions section. It replaces the panel Clomiusam used to have.
+- **Agent usage.** The models you use most, their tokens and an estimated cost, by day or in total. It reads the logs that Claude Code, Codex, Antigravity and Grok leave on your computer, and keeps its own history so nothing is lost if those tools delete theirs.
+- **Less memory.** Just after opening, it takes about 30% less than before in our tests, and it gives back more when you minimize the window.
+- **Git rests.** With a repository open, Clomiusam no longer keeps checking its status when nothing has changed.
+- **A better image viewer.** Pictures are always shown whole and centered, with zoom and drag. You can also reduce their size (WebP, JPEG or PNG) and move them to another folder, and the binary file warning is gone.
+- **Ctrl+A only selects text.** In an extension's panel it no longer highlights the whole window.
+- **A build for Windows on ARM**, as an installer and a portable version.
+- **Refreshed buttons and panels.**
 
 ## Features
 
-- **Native desktop app.** Clomiusam opens in its own window with its own icon, no browser involved. Its core is written in Rust and is under 1 MB.
+- **Native desktop app.** Clomiusam opens in its own window with its own icon, no browser involved. Its core is written in Rust and is under 2 MB.
 - **Your real folders.** Open, edit and save files on your disk. Deleted files go to the Windows Recycle Bin.
 - **Spanish by default.** No language pack to install.
 - **Themes.** 15 themes and a custom one with your own colors, corner radius and panel spacing.
 - **Settings made for people.** The settings that matter are at hand, with search. The full technical list is still there if you need it.
 - **Its own interface.** Floating panels, a title bar with an action search and quick buttons, and a loading screen with the logo. The Windows title bar is gone: minimize, maximize and close live in Clomiusam's own bar, as in modern editors.
 - **Code in color.** Syntax highlighting for 48 languages, built in.
-- **Claude Code built in.** In its own panel, which you can move to either side bar, with the session's usage always in view.
-- **Usage and credits.** How much you've used today, this session and this month, in tokens and estimated cost.
+- **Run without setup.** Ctrl+Alt+N finds the compiler, builds if needed and shows the result.
+- **Checkpoints.** Save the state of your project, compare it later and go back to it if something goes wrong.
+- **Agent usage.** The AI models you use most, their tokens and estimated cost. The cost comes from public prices and may not match your bill.
 - **Git and GitHub built in.** A redesigned panel to commit, switch branches, sync and browse history. The explorer and the editor gutter show what changed, in Git's colors. Connect your GitHub account to see, clone and link your repositories, private ones included.
 - **File viewers.** Open Word documents (.docx) as pages, with search and zoom, and SVG files as images, with a button to edit their code side by side.
 - **A real terminal.** PowerShell or CMD, with Ctrl+Ñ or the title bar button. Closing Clomiusam closes everything you started in it.
-- **Extensions** from Open VSX.
+- **Extensions** from Open VSX, such as Claude Code, Python or Java.
 - **Free, with telemetry off.**
 
 ## Download
 
-Download the installer (`Clomiusam-<version>-x64-setup.exe`) from **[Releases](../../releases)** and run it. It installs for your user only, without administrator rights, and can be uninstalled from Windows Settings.
+Download the file for your computer from **[Releases](../../releases/latest)**:
+
+| Your computer | Installer | Portable |
+| --- | --- | --- |
+| Most computers (Intel or AMD) | `Clomiusam-0.1.17-x64-setup.exe` | `Clomiusam-0.1.17-x64-portable.zip` |
+| Windows on ARM (Snapdragon) | `Clomiusam-0.1.17-arm64-setup.exe` | `Clomiusam-0.1.17-arm64-portable.zip` |
+
+The installer is for your user only, needs no administrator rights and can be removed from Windows Settings. To use the portable version, extract it to a folder and open `Clomiusam.exe`.
+
+If you're updating, close any open Clomiusam windows first.
 
 **Updates:** when you open Clomiusam it checks once for a new version and, if there is one, shows a notice with a download button. Clomiusam leaves nothing running in the background: no services, no scheduled tasks, no autostart. You can turn the check off in *Settings → Startup* or run it any time from *Help → Check for updates*.
 
 Requirements:
-- Windows 10 or 11 (x64).
+- Windows 10 or 11, x64 or ARM64.
 - The Microsoft Edge WebView2 Runtime. It ships with Windows 11; on Windows 10 you can get it from Microsoft.
 
 ## Status
@@ -83,11 +105,9 @@ Requirements:
 Clomiusam is in **preview**.
 
 Coming next:
-- **More AI panels.** Codex and Gemini CLI, like Claude Code, with their usage in the same credits area.
-- A diff of every AI change before it's applied.
-- Detection of changes made outside the editor.
-- Tasks and debugging.
-- A Windows ARM64 build.
+- A background image for the window.
+- Errors explained in plain words, without using AI.
+- Better search.
 
 ## License
 

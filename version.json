@@ -1,18 +1,22 @@
 {
-    "version": "0.1.15",
-    "date": "2026-12-06",
-    "minimum": "0.0.0",
-    "notes": {
-        "es": "Claude Code en su propio panel y zona de uso y créditos (tokens y coste de la sesión, del día y del mes). Git en el explorador como en VS Code, push y pull con tu cuenta de GitHub, deshacer un commit sin subir y arreglo de una pestaña vacía al reabrir.",
-        "en": "Claude Code in its own panel and a usage and credits area (tokens and cost for the session, the day and the month). Git in the explorer as in VS Code, push and pull with your GitHub account, undo a commit you haven't pushed, and a fix for an empty tab after reopening."
-    },
-    "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
-    "downloads": {
-        "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.15/Clomiusam-0.1.15-x64-setup.exe",
-        "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.15/Clomiusam-0.1.15-x64-portable.zip"
-    },
-    "sha256": {
-        "x64": "c24b51d5b54b218b42405af5fda8326fe35d42dc710d8f655ad6eda937b5e907",
-        "x64-portable": "6b778091aed6e3feefe04db23de6417540e56856f13be03a6c0d8db9402ab323"
-    }
+  "version": "0.1.17",
+  "date": "2026-12-23",
+  "minimum": "0.0.0",
+  "notes": {
+    "es": "Extensiones de VS Code de Open VSX, como Claude Code, con su ficha de información. Nueva página Uso de agentes: modelos más usados de Claude Code, Codex, Antigravity y Grok, con un historial que no se pierde. Gasta menos memoria y Git ya no se consulta sin parar. Visor de imágenes nuevo: reduce el peso de una imagen, muévela de carpeta y sin avisos de archivo binario. Botones unificados en toda la aplicación. Ctrl+A solo selecciona texto. Versión para Windows en ARM.",
+    "en": "VS Code extensions from Open VSX, such as Claude Code, each with its own page. New Agent usage page: the models you use most in Claude Code, Codex, Antigravity and Grok, with a history that isn't lost. Uses less memory, and Git is no longer checked nonstop. New image viewer: reduce the size of a picture, move it to another folder, and no binary file warnings. The same buttons across the whole application. Ctrl+A only selects text. A build for Windows on ARM."
+  },
+  "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
+  "downloads": {
+    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-x64-setup.exe",
+    "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-x64-portable.zip",
+    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-arm64-setup.exe",
+    "arm64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-arm64-portable.zip"
+  },
+  "sha256": {
+    "x64": "d3116a716264b00f3e3a52ad0c10c0d054886acd4dd4ec74d51a56434fb756f8",
+    "x64-portable": "ce8295cf37695bd69289bbe4e6521fd392ccd5fbaa5788516c751d963cc2f2c9",
+    "arm64": "5252807b2e8910d2da1d008ee3c8817e28473cc96ea74039e03697975ae342e8",
+    "arm64-portable": "d807cffe0a671f3574c5945e4a0a352d4067ddee3602690736064cf825fdbc0d"
+  }
 }
