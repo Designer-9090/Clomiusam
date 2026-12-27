@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 503.5 64" width="2014" height="256" color="#14112A" role="img" aria-labelledby="nano-title">
+  <title id="nano-title">Clomiusam Nano</title>
+  <defs>
+    <linearGradient id="nano-g1" gradientUnits="userSpaceOnUse" x1="28" y1="4" x2="32" y2="28"><stop offset="0" stop-color="#443DA3"/><stop offset=".6" stop-color="#2F2799"/><stop offset="1" stop-color="#261F7A"/></linearGradient>
+    <linearGradient id="nano-g2" gradientUnits="userSpaceOnUse" x1="4" y1="8" x2="32" y2="28"><stop offset="0" stop-color="#8668FF"/><stop offset=".6" stop-color="#7857FF"/><stop offset="1" stop-color="#6046CC"/></linearGradient>
+    <linearGradient id="nano-g3" gradientUnits="userSpaceOnUse" x1="4" y1="14" x2="24" y2="32"><stop offset="0" stop-color="#564CCF"/><stop offset=".6" stop-color="#4338CA"/><stop offset="1" stop-color="#362DA2"/></linearGradient>
+    <linearGradient id="nano-g4" gradientUnits="userSpaceOnUse" x1="38" y1="34" x2="25" y2="38"><stop offset="0" stop-color="#9F86FF"/><stop offset=".6" stop-color="#9478FF"/><stop offset="1" stop-color="#7660CC"/></linearGradient>
+    <linearGradient id="nano-g5" gradientUnits="userSpaceOnUse" x1="44" y1="28" x2="37" y2="28"><stop offset="0" stop-color="#CABAFF"/><stop offset=".6" stop-color="#C4B2FF"/><stop offset="1" stop-color="#9D8ECC"/></linearGradient>
+    <linearGradient id="nano-g6" gradientUnits="userSpaceOnUse" x1="37" y1="41" x2="25" y2="50"><stop offset="0" stop-color="#967BFF"/><stop offset=".6" stop-color="#8A6CFF"/><stop offset="1" stop-color="#6E56CC"/></linearGradient>
+    <linearGradient id="nano-g7" gradientUnits="userSpaceOnUse" x1="12" y1="62" x2="25" y2="48"><stop offset="0" stop-color="#6050DC"/><stop offset=".6" stop-color="#4E3DD8"/><stop offset="1" stop-color="#3E31AD"/></linearGradient>
+    <linearGradient id="nano-g8" gradientUnits="userSpaceOnUse" x1="7" y1="55" x2="22" y2="47"><stop offset="0" stop-color="#443DA3"/><stop offset=".6" stop-color="#2F2799"/><stop offset="1" stop-color="#261F7A"/></linearGradient>
+    <linearGradient id="nano-g9" gradientUnits="userSpaceOnUse" x1="41" y1="14" x2="43" y2="25"><stop offset="0" stop-color="#8668FF"/><stop offset=".6" stop-color="#7857FF"/><stop offset="1" stop-color="#6046CC"/></linearGradient>
+    <linearGradient id="nano-g10" gradientUnits="userSpaceOnUse" x1="49" y1="19" x2="47" y2="19"><stop offset="0" stop-color="#6050DC"/><stop offset=".6" stop-color="#4E3DD8"/><stop offset="1" stop-color="#3E31AD"/></linearGradient>
+    <linearGradient id="nano-g11" gradientUnits="userSpaceOnUse" x1="64" y1="12.5" x2="48.5" y2="17"><stop offset="0" stop-color="#CABAFF"/><stop offset=".6" stop-color="#C4B2FF"/><stop offset="1" stop-color="#9D8ECC"/></linearGradient>
+  </defs>
+  <g id="nano-symbol">
+    <path fill="url(#nano-g1)" d="M36 24L31 2L22 14L27 32Z"/>
+    <path fill="url(#nano-g2)" d="M36 24L27 32L2 8L17 13Z"/>
+    <path fill="url(#nano-g3)" d="M27 32L2 8L9 25L20 34Z"/>
+    <path fill="url(#nano-g4)" d="M36 24L27 32L24 45L39 40Z"/>
+    <path fill="url(#nano-g5)" d="M36 24L47 25L39 40Z"/>
+    <path fill="url(#nano-g6)" d="M24 45L39 40L25 53Z"/>
+    <path fill="url(#nano-g7)" d="M24 45L25 53L10 63Z"/>
+    <path fill="url(#nano-g8)" d="M24 45L10 63L6 53Z"/>
+    <path fill="url(#nano-g9)" d="M36 24L39 15L47 14L47 25Z"/>
+    <path fill="url(#nano-g10)" d="M47 14L50 19L47 25Z"/>
+    <path fill="url(#nano-g11)" d="M48.2 16L64 12.5L50 19Z"/>
+  </g>
+  <path id="clomiusam-wordmark" fill="currentColor" d="M97 12L105 12L105 18L97 18ZM97 46L105 46L105 52L97 52ZM86 23L92 23L92 41L86 41ZM86 23L97 12L99.49 18L92 25.49ZM110 25.49L102.51 18L105 12L116 23ZM92 38.51L99.49 46L97 52L86 41ZM116 41L105 52L102.51 46L110 38.51ZM110 23L116 23L116 25.49L110 25.49ZM110 38.51L116 38.51L116 41L110 41ZM123 12L129 12L129 52L123 52ZM143.5 24L153.5 24L153.5 30L143.5 30ZM143.5 46L153.5 46L153.5 52L143.5 52ZM135.5 32L141.5 32L141.5 44L135.5 44ZM155.5 32L161.5 32L161.5 44L155.5 44ZM135.5 32L143.5 24L145.99 30L141.5 34.49ZM155.5 34.49L151.01 30L153.5 24L161.5 32ZM141.5 41.51L145.99 46L143.5 52L135.5 44ZM161.5 44L153.5 52L151.01 46L155.5 41.51ZM168 24L202 24L202 30L168 30ZM168 24L174 24L174 52L168 52ZM204 32L210 32L210 52L204 52ZM204 34.49L199.51 30L202 24L210 32ZM186 24L192 24L192 52L186 52ZM181.51 30L186 30L186 34.49ZM217 24L223 24L223 52L217 52ZM216.5 12L223.5 12L223.5 19L216.5 19ZM238 46L254 46L254 52L238 52ZM230 24L236 24L236 44L230 44ZM248 24L254 24L254 52L248 52ZM236 41.51L240.49 46L238 52L230 44ZM266 24L282 24L282 30L266 30ZM266 35L276 35L276 41L266 41ZM260 30L266 30L266 35L260 35ZM260 30L266 24L268.49 30L266 32.49ZM266 32.51L268.49 35L266 41L260 35ZM266 35L276 35L276 41L266 41ZM260 46L276 46L276 52L260 52ZM276 41L282 41L282 46L276 46ZM276 43.49L273.51 41L276 35L282 41ZM282 46L276 52L273.51 46L276 43.51ZM291 24L304 24L304 30L291 30ZM306 32L312 32L312 52L306 52ZM306 34.49L301.51 30L304 24L312 32ZM294 35L312 35L312 41L294 41ZM294 46L312 46L312 52L294 52ZM288 41L294 41L294 46L288 46ZM288 41L294 35L296.49 41L294 43.49ZM294 43.51L296.49 46L294 52L288 46ZM318.5 24L352.5 24L352.5 30L318.5 30ZM318.5 24L324.5 24L324.5 52L318.5 52ZM354.5 32L360.5 32L360.5 52L354.5 52ZM354.5 34.49L350.01 30L352.5 24L360.5 32ZM336.5 24L342.5 24L342.5 52L336.5 52ZM332.01 30L336.5 30L336.5 34.49Z"/>
+  <path id="nano-wordmark" fill="#7857FF" d="M380 12L386 12L386 52L380 52ZM404 12L410 12L410 52L404 52ZM380 12L386.8 12L410 52L403.2 52ZM419.5 24L432.5 24L432.5 30L419.5 30ZM434.5 32L440.5 32L440.5 52L434.5 52ZM434.5 34.49L430.01 30L432.5 24L440.5 32ZM422.5 35L440.5 35L440.5 41L422.5 41ZM422.5 46L440.5 46L440.5 52L422.5 52ZM416.5 41L422.5 41L422.5 46L416.5 46ZM416.5 41L422.5 35L424.99 41L422.5 43.49ZM422.5 43.51L424.99 46L422.5 52L416.5 46ZM447 24L453 24L453 52L447 52ZM447 24L463 24L463 30L447 30ZM465 34.49L460.51 30L463 24L471 32ZM465 32L471 32L471 52L465 52ZM485.5 24L495.5 24L495.5 30L485.5 30ZM485.5 46L495.5 46L495.5 52L485.5 52ZM477.5 32L483.5 32L483.5 44L477.5 44ZM497.5 32L503.5 32L503.5 44L497.5 44ZM477.5 32L485.5 24L487.99 30L483.5 34.49ZM497.5 34.49L493.01 30L495.5 24L503.5 32ZM483.5 41.51L487.99 46L485.5 52L477.5 44ZM503.5 44L495.5 52L493.01 46L497.5 41.51Z"/>
+</svg>

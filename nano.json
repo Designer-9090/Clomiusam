@@ -1,18 +1,18 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "date": "2026-12-27",
   "minimum": "0.0.0",
   "notes": {
-    "es": "Git, versiones de cada archivo por días y vista previa de proyectos. Visor de Markdown y de SVG. Al cerrar sin guardar se ven los cambios y queda una copia. Aviso de versiones nuevas.",
-    "en": "Git, versions of each file by day and project preview. Markdown and SVG viewers. Closing without saving shows the changes and keeps a copy. Notice of new versions."
+    "es": "Elimina archivos y carpetas desde el explorador, con el botón derecho o Supr. Nano pregunta antes y van a la Papelera de Windows. Si había cambios sin guardar, queda una copia en Versiones.",
+    "en": "Delete files and folders from the explorer, with a right click or the Delete key. Nano asks first, and they go to the Windows Recycle Bin. Unsaved changes are kept as a copy in Versions."
   },
   "url": "https://github.com/Designer-9090/Clomiusam#clomiusam-nano",
   "downloads": {
-    "x64": "https://github.com/Designer-9090/Clomiusam/raw/main/nano/ClomiusamNano-0.1.1-x64.exe",
-    "arm64": "https://github.com/Designer-9090/Clomiusam/raw/main/nano/ClomiusamNano-0.1.1-arm64.exe"
+    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.2-x64.exe",
+    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.2-arm64.exe"
   },
   "sha256": {
-    "x64": "af7a80bcc4769de03e379e03df9f186d06f9e87c28bd67cae955ae0f9717a83e",
-    "arm64": "5e3bbd0ea9aede02b41f105e84676cce2b2ad76e108a4de3c314e7ad253729a4"
+    "x64": "5a79996f56ee53c2da69d2f52c3f12ba4ef0c8d52c8198d8c12af63385e0702c",
+    "arm64": "54611c6dab07bfb85cc9980aa82773f6234fe228be58a5460071335ff4a5c166"
   }
 }

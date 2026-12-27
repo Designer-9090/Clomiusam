@@ -1,37 +1,89 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-logo-on-dark.svg">
-    <img src="resources/clomiusam-logo.svg" alt="Clomiusam" width="420">
-  </picture>
-</p>
+<h1 align="center">Clomiusam &amp; Clomiusam Nano</h1>
 
 <p align="center">
-  <b>The code editor by Distamus.</b><br>
-  A native Windows app: fast, in your language and made your way.<br>
-  <sub>Latest version: <b>0.1.17</b> · <a href="../../releases/latest">Download</a><br>
-  Website: <a href="https://clomiusam.vercel.app/">clomiusam.vercel.app</a></sub>
+  <b>Two code editors by Distamus for Windows.</b><br>
+  A complete one and a minimal one. Both free.<br>
+  <sub>Website: <a href="https://clomiusam.vercel.app/">clomiusam.vercel.app</a></sub>
 </p>
 
 <p align="center">
   <a href="README.es.md">Español</a> · <b>English</b>
 </p>
 
-<p align="center">
-  <a href="../../releases/latest"><img alt="Version 0.1.17" src="https://img.shields.io/badge/version-0.1.17-7857FF"></a>
-  <img alt="Windows x64 and ARM64" src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-7857FF">
-  <img alt="Status: preview" src="https://img.shields.io/badge/status-preview-B8A2FF">
-  <img alt="Free" src="https://img.shields.io/badge/price-free-4338CA">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-logo-on-dark.svg"><img src="resources/clomiusam-logo.svg" alt="Clomiusam" width="192"></picture></p>
+      <p><b>The complete one, for everyday work.</b></p>
+      <ul>
+        <li>Extensions from Open VSX</li>
+        <li>15 themes plus your own</li>
+        <li>Git and GitHub, checkpoints and one-button run</li>
+        <li>Installer or portable</li>
+      </ul>
+      <p><sub>Version 0.1.17 · preview</sub></p>
+      <p><a href="../../releases/tag/Clomiusam"><b>Download Clomiusam</b></a> · <a href="#clomiusam">Learn more</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-nano-logo-on-dark.svg"><img src="resources/clomiusam-nano-logo.svg" alt="Clomiusam Nano" width="267"></picture></p>
+      <p><b>The minimal one, to open, edit and move on.</b></p>
+      <ul>
+        <li>A single 1.2 MB file, nothing to install</li>
+        <li>Written in Rust, no web engine</li>
+        <li>Terminal, AI agents and Git</li>
+        <li>1.4 MB of memory just after opening</li>
+      </ul>
+      <p><sub>Version 0.1.2 · prototype, in Spanish</sub></p>
+      <p><a href="../../releases/tag/Nano"><b>Download Nano</b></a> · <a href="#clomiusam-nano">Learn more</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Clomiusam Nano
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-nano-logo-on-dark.svg"><img src="resources/clomiusam-nano-logo.svg" alt="Clomiusam Nano" width="346"></picture>
+
+A minimal editor, separate from Clomiusam and written in Rust, that needs no WebView2 and no installation. It is at version **0.1.2** and it is a prototype: keep a copy of anything important. Its interface is in Spanish only.
+
+![Clomiusam Nano with code and a terminal open](docs/screenshots/nano.webp)
+
+| Git in Nano | New version notice |
+| --- | --- |
+| ![Nano's Git panel with the changes in a file](docs/screenshots/nano-git.webp) | ![Nano shows what a new version brings, with Download and Not now buttons](docs/screenshots/nano-version.webp) |
+
+- **Little memory.** Just after opening, it uses 1.4 MB of private memory in our tests.
+- **Terminal and agents.** Claude Code, Codex, Gemini, OpenCode, Copilot, Qwen Code and Cursor, if you already have them installed.
+- **Git, versions of each file and a preview** of Astro, Vite or Next.js projects.
+- **Markdown and SVG viewers**, plus the themes from extensions you already have.
+
+**New in 0.1.2:** delete files and folders from the explorer, with a right click or the Delete key. It asks first, and they go to the Windows Recycle Bin.
+
+### Download Nano
+
+| Your computer | File |
+| --- | --- |
+| Most computers (Intel or AMD) | [`ClomiusamNano-0.1.2-x64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-x64.exe) |
+| Windows on ARM (Snapdragon) | [`ClomiusamNano-0.1.2-arm64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-arm64.exe), not yet tested on an ARM computer |
+
+It is a single file: put it wherever you like and open it. It isn't digitally signed, so Windows may warn you the first time. The SHA-256 hashes are in [`nano.json`](nano.json).
+
+**New versions:** when it opens, Nano reads `nano.json` once. If there is a new version, it tells you and shows what's in it, with a download button. It doesn't install anything by itself: close Nano and replace its file with the new one. You can turn this off in *Configuración → Notificaciones*.
+
+---
+
+## Clomiusam
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-logo-on-dark.svg"><img src="resources/clomiusam-logo.svg" alt="Clomiusam" width="248"></picture>
+
+The complete programming environment: a native Windows app, fast, in your language and made your way.
 
 <p align="center">
   <img src="docs/screenshots/portada.webp" alt="The Clomiusam icon, open in a taskbar" width="860">
 </p>
 
-> **New: [Clomiusam Nano](#clomiusam-nano)**, its little sibling: an editor in a single 1.2 MB file.
-
----
-
-## Screenshots
+### Screenshots
 
 **Run a file**
 
@@ -53,7 +105,7 @@
 | --- | --- |
 | ![PowerShell inside Clomiusam](docs/screenshots/terminal.webp) | ![Command palette searching for a theme](docs/screenshots/paleta.webp) |
 
-## New in 0.1.17
+### New in 0.1.17
 
 - **Extensions with their own page.** Search Open VSX and check the description, version, downloads and license before you install.
 - **Claude Code, through Anthropic's official extension.** Install it from the extensions section. It replaces the panel Clomiusam used to have.
@@ -65,7 +117,7 @@
 - **A build for Windows on ARM**, as an installer and a portable version.
 - **Refreshed buttons and panels.**
 
-## Features
+### Features
 
 - **Native desktop app.** Clomiusam opens in its own window with its own icon, no browser involved. Its core is written in Rust and is under 2 MB.
 - **Your real folders.** Open, edit and save files on your disk. Deleted files go to the Windows Recycle Bin.
@@ -83,9 +135,9 @@
 - **Extensions** from Open VSX, such as Claude Code, Python or Java.
 - **Free, with telemetry off.**
 
-## Download
+### Download
 
-Download the file for your computer from **[Releases](../../releases/latest)**:
+Download the file for your computer from **[Releases](../../releases/tag/Clomiusam)**:
 
 | Your computer | Installer | Portable |
 | --- | --- | --- |
@@ -102,33 +154,11 @@ Clomiusam requirements:
 - Windows 10 or 11, x64 or ARM64.
 - The Microsoft Edge WebView2 Runtime. It ships with Windows 11; on Windows 10 you can get it from Microsoft.
 
-## Clomiusam Nano
-
-A minimal editor, separate from Clomiusam and written in Rust, that needs no WebView2 and no installation. It is at version **0.1.1** and it is a prototype: keep a copy of anything important. Its interface is in Spanish only.
-
-![Clomiusam Nano with code and a terminal open](docs/screenshots/nano.webp)
-
-| Git in Nano | New version notice |
-| --- | --- |
-| ![Nano's Git panel with the changes in a file](docs/screenshots/nano-git.webp) | ![Nano shows what a new version brings, with Download and Not now buttons](docs/screenshots/nano-version.webp) |
-
-- **Little memory.** Just after opening, it uses 1.4 MB of private memory in our tests.
-- **Terminal and agents.** Claude Code, Codex, Gemini, OpenCode, Copilot, Qwen Code and Cursor, if you already have them installed.
-- **Git, versions of each file and a preview** of Astro, Vite or Next.js projects.
-- **Markdown and SVG viewers**, plus the themes from extensions you already have.
-
-| Your computer | File |
-| --- | --- |
-| Most computers (Intel or AMD) | [`ClomiusamNano-0.1.1-x64.exe`](../../raw/main/nano/ClomiusamNano-0.1.1-x64.exe) |
-| Windows on ARM (Snapdragon) | [`ClomiusamNano-0.1.1-arm64.exe`](../../raw/main/nano/ClomiusamNano-0.1.1-arm64.exe), not yet tested on an ARM computer |
-
-It is a single file: put it wherever you like and open it. It isn't digitally signed, so Windows may warn you the first time. The SHA-256 hashes are in [`nano.json`](nano.json).
-
-**New versions:** when it opens, Nano reads `nano.json` once. If there is a new version, it tells you and shows what's in it, with a download button. It doesn't install anything by itself: close Nano and replace its file with the new one. You can turn this off in *Configuración → Notificaciones*.
+---
 
 ## Status
 
-Clomiusam is in **preview**.
+Clomiusam is in **preview** and Clomiusam Nano is a **prototype**.
 
 Coming next:
 - A background image for the window.

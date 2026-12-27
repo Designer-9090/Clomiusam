@@ -6,12 +6,12 @@
     "es": "Extensiones de VS Code de Open VSX, como Claude Code, con su ficha de información. Nueva página Uso de agentes: modelos más usados de Claude Code, Codex, Antigravity y Grok, con un historial que no se pierde. Gasta menos memoria y Git ya no se consulta sin parar. Visor de imágenes nuevo: reduce el peso de una imagen, muévela de carpeta y sin avisos de archivo binario. Botones unificados en toda la aplicación. Ctrl+A solo selecciona texto. Versión para Windows en ARM.",
     "en": "VS Code extensions from Open VSX, such as Claude Code, each with its own page. New Agent usage page: the models you use most in Claude Code, Codex, Antigravity and Grok, with a history that isn't lost. Uses less memory, and Git is no longer checked nonstop. New image viewer: reduce the size of a picture, move it to another folder, and no binary file warnings. The same buttons across the whole application. Ctrl+A only selects text. A build for Windows on ARM."
   },
-  "url": "https://github.com/Designer-9090/Clomiusam/releases/latest",
+  "url": "https://github.com/Designer-9090/Clomiusam/releases/tag/Clomiusam",
   "downloads": {
-    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-x64-setup.exe",
-    "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-x64-portable.zip",
-    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-arm64-setup.exe",
-    "arm64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/v0.1.1X/Clomiusam-0.1.17-arm64-portable.zip"
+    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/Clomiusam/Clomiusam-0.1.17-x64-setup.exe",
+    "x64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/Clomiusam/Clomiusam-0.1.17-x64-portable.zip",
+    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/Clomiusam/Clomiusam-0.1.17-arm64-setup.exe",
+    "arm64-portable": "https://github.com/Designer-9090/Clomiusam/releases/download/Clomiusam/Clomiusam-0.1.17-arm64-portable.zip"
   },
   "sha256": {
     "x64": "d3116a716264b00f3e3a52ad0c10c0d054886acd4dd4ec74d51a56434fb756f8",
