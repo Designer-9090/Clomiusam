@@ -33,7 +33,7 @@
         <li>Terminal, agentes de IA y Git</li>
         <li>1,4 MB de memoria recién abierto</li>
       </ul>
-      <p><sub>Versión 0.1.2 · prototipo</sub></p>
+      <p><sub>Versión 0.1.3 · prototipo</sub></p>
       <p><a href="../../releases/tag/Nano"><b>Descargar Nano</b></a> · <a href="#clomiusam-nano">Saber más</a></p>
     </td>
   </tr>
@@ -45,7 +45,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-nano-logo-on-dark.svg"><img src="resources/clomiusam-nano-logo.svg" alt="Clomiusam Nano" width="346"></picture>
 
-Un editor mínimo y aparte de Clomiusam, escrito en Rust, que no necesita WebView2 ni instalación. Está en la versión **0.1.2** y es un prototipo: guarda copia de lo importante.
+Un editor mínimo y aparte de Clomiusam, escrito en Rust, que no necesita WebView2 ni instalación. Está en la versión **0.1.3** y es un prototipo: guarda copia de lo importante.
 
 ![Clomiusam Nano con el código y una terminal abiertos](docs/screenshots/nano.webp)
 
@@ -58,18 +58,20 @@ Un editor mínimo y aparte de Clomiusam, escrito en Rust, que no necesita WebVie
 - **Git, versiones de cada archivo y vista previa** de proyectos de Astro, Vite o Next.js.
 - **Visor de Markdown y de SVG**, y los temas de las extensiones que ya tengas.
 
-**Nuevo en la 0.1.2:** elimina archivos y carpetas desde el explorador, con el botón derecho o Supr. Pregunta antes, y van a la Papelera de Windows.
+**Nuevo en la 0.1.3:** el botón **Actualizar** cambia Nano por la versión nueva en su sitio, sin dejar copias y sin tocar tus accesos directos.
+
+**En la 0.1.2:** elimina archivos y carpetas desde el explorador, con el botón derecho o Supr. Pregunta antes, y van a la Papelera de Windows.
 
 ### Descargar Nano
 
 | Tu equipo | Archivo |
 | --- | --- |
-| La mayoría (Intel o AMD) | [`ClomiusamNano-0.1.2-x64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-x64.exe) |
-| Windows en ARM (Snapdragon) | [`ClomiusamNano-0.1.2-arm64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-arm64.exe), aún sin probar en un equipo ARM |
+| La mayoría (Intel o AMD) | [`ClomiusamNano-0.1.3-x64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.3-x64.exe) |
+| Windows en ARM (Snapdragon) | [`ClomiusamNano-0.1.3-arm64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.3-arm64.exe), aún sin probar en un equipo ARM |
 
 Es un solo archivo: ponlo donde quieras y ábrelo. No lleva firma digital, así que Windows puede avisar la primera vez. Las huellas SHA-256 están en [`nano.json`](nano.json).
 
-**Versiones nuevas:** al abrirse, Nano lee `nano.json` una vez. Si hay una versión nueva, avisa y enseña qué trae, con un botón para descargarla. No la instala por su cuenta: cierra Nano y cambia su archivo por el nuevo. Se puede apagar en *Configuración → Notificaciones*.
+**Versiones nuevas:** al abrirse, Nano lee `nano.json` una vez. Si hay una versión nueva, avisa y enseña qué trae, con un botón para actualizar: la descarga, comprueba su huella y la pone en el sitio de la anterior. No lo hace por su cuenta. Desde la 0.1.2 o anteriores, cierra Nano y pon el archivo nuevo en lugar del viejo, con el mismo nombre, por última vez. Se puede apagar en *Configuración → Notificaciones*.
 
 ---
 

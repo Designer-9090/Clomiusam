@@ -33,7 +33,7 @@
         <li>Terminal, AI agents and Git</li>
         <li>1.4 MB of memory just after opening</li>
       </ul>
-      <p><sub>Version 0.1.2 · prototype, in Spanish</sub></p>
+      <p><sub>Version 0.1.3 · prototype, in Spanish</sub></p>
       <p><a href="../../releases/tag/Nano"><b>Download Nano</b></a> · <a href="#clomiusam-nano">Learn more</a></p>
     </td>
   </tr>
@@ -45,7 +45,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="resources/clomiusam-nano-logo-on-dark.svg"><img src="resources/clomiusam-nano-logo.svg" alt="Clomiusam Nano" width="346"></picture>
 
-A minimal editor, separate from Clomiusam and written in Rust, that needs no WebView2 and no installation. It is at version **0.1.2** and it is a prototype: keep a copy of anything important. Its interface is in Spanish only.
+A minimal editor, separate from Clomiusam and written in Rust, that needs no WebView2 and no installation. It is at version **0.1.3** and it is a prototype: keep a copy of anything important. Its interface is in Spanish only.
 
 ![Clomiusam Nano with code and a terminal open](docs/screenshots/nano.webp)
 
@@ -58,18 +58,20 @@ A minimal editor, separate from Clomiusam and written in Rust, that needs no Web
 - **Git, versions of each file and a preview** of Astro, Vite or Next.js projects.
 - **Markdown and SVG viewers**, plus the themes from extensions you already have.
 
-**New in 0.1.2:** delete files and folders from the explorer, with a right click or the Delete key. It asks first, and they go to the Windows Recycle Bin.
+**New in 0.1.3:** the **Update** button (*Actualizar*) replaces Nano with the new version in place, with no extra copies and the same shortcuts.
+
+**In 0.1.2:** delete files and folders from the explorer, with a right click or the Delete key. It asks first, and they go to the Windows Recycle Bin.
 
 ### Download Nano
 
 | Your computer | File |
 | --- | --- |
-| Most computers (Intel or AMD) | [`ClomiusamNano-0.1.2-x64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-x64.exe) |
-| Windows on ARM (Snapdragon) | [`ClomiusamNano-0.1.2-arm64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.2-arm64.exe), not yet tested on an ARM computer |
+| Most computers (Intel or AMD) | [`ClomiusamNano-0.1.3-x64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.3-x64.exe) |
+| Windows on ARM (Snapdragon) | [`ClomiusamNano-0.1.3-arm64.exe`](../../releases/download/Nano/ClomiusamNano-0.1.3-arm64.exe), not yet tested on an ARM computer |
 
 It is a single file: put it wherever you like and open it. It isn't digitally signed, so Windows may warn you the first time. The SHA-256 hashes are in [`nano.json`](nano.json).
 
-**New versions:** when it opens, Nano reads `nano.json` once. If there is a new version, it tells you and shows what's in it, with a download button. It doesn't install anything by itself: close Nano and replace its file with the new one. You can turn this off in *Configuración → Notificaciones*.
+**New versions:** when it opens, Nano reads `nano.json` once. If there is a new version, it tells you and shows what's in it, with an update button: it downloads it, checks its hash and puts it in place of the old one. It never does so by itself. From 0.1.2 or earlier, close Nano and put the new file in place of the old one, with the same name, one last time. You can turn this off in *Configuración → Notificaciones*.
 
 ---
 
