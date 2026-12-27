@@ -27,6 +27,8 @@
   <img src="docs/screenshots/portada.webp" alt="The Clomiusam icon, open in a taskbar" width="860">
 </p>
 
+> **New: [Clomiusam Nano](#clomiusam-nano)**, its little sibling: an editor in a single 1.2 MB file.
+
 ---
 
 ## Screenshots
@@ -96,9 +98,33 @@ If you're updating, close any open Clomiusam windows first.
 
 **Updates:** when you open Clomiusam it checks once for a new version and, if there is one, shows a notice with a download button. Clomiusam leaves nothing running in the background: no services, no scheduled tasks, no autostart. You can turn the check off in *Settings → Startup* or run it any time from *Help → Check for updates*.
 
-Requirements:
+Clomiusam requirements:
 - Windows 10 or 11, x64 or ARM64.
 - The Microsoft Edge WebView2 Runtime. It ships with Windows 11; on Windows 10 you can get it from Microsoft.
+
+## Clomiusam Nano
+
+A minimal editor, separate from Clomiusam and written in Rust, that needs no WebView2 and no installation. It is at version **0.1.1** and it is a prototype: keep a copy of anything important. Its interface is in Spanish only.
+
+![Clomiusam Nano with code and a terminal open](docs/screenshots/nano.webp)
+
+| Git in Nano | New version notice |
+| --- | --- |
+| ![Nano's Git panel with the changes in a file](docs/screenshots/nano-git.webp) | ![Nano shows what a new version brings, with Download and Not now buttons](docs/screenshots/nano-version.webp) |
+
+- **Little memory.** Just after opening, it uses 1.4 MB of private memory in our tests.
+- **Terminal and agents.** Claude Code, Codex, Gemini, OpenCode, Copilot, Qwen Code and Cursor, if you already have them installed.
+- **Git, versions of each file and a preview** of Astro, Vite or Next.js projects.
+- **Markdown and SVG viewers**, plus the themes from extensions you already have.
+
+| Your computer | File |
+| --- | --- |
+| Most computers (Intel or AMD) | [`ClomiusamNano-0.1.1-x64.exe`](../../raw/main/nano/ClomiusamNano-0.1.1-x64.exe) |
+| Windows on ARM (Snapdragon) | [`ClomiusamNano-0.1.1-arm64.exe`](../../raw/main/nano/ClomiusamNano-0.1.1-arm64.exe), not yet tested on an ARM computer |
+
+It is a single file: put it wherever you like and open it. It isn't digitally signed, so Windows may warn you the first time. The SHA-256 hashes are in [`nano.json`](nano.json).
+
+**New versions:** when it opens, Nano reads `nano.json` once. If there is a new version, it tells you and shows what's in it, with a download button. It doesn't install anything by itself: close Nano and replace its file with the new one. You can turn this off in *Configuración → Notificaciones*.
 
 ## Status
 

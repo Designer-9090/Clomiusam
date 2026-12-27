@@ -14,6 +14,8 @@ y sus avisos de copyright; su código fuente está disponible en los enlaces.
 | `fuzzy` (algorithm ported to Rust) | MIT | https://github.com/mattyork/fuzzy |
 | tao, wry (window and WebView2 for Rust) | MIT or Apache-2.0 | https://github.com/tauri-apps |
 | Microsoft WebView2 loader (`WebView2Loader.dll`) | Microsoft WebView2 SDK license | https://www.nuget.org/packages/Microsoft.Web.WebView2 |
+| `windows` for Rust (Clomiusam Nano) | MIT or Apache-2.0 | https://github.com/microsoft/windows-rs |
+| Simple Icons (language logos in Clomiusam Nano / logotipos de lenguajes) | CC0-1.0 | https://github.com/simple-icons/simple-icons |
 
 Other npm and Rust dependencies are distributed under the licenses stated in each package.
 

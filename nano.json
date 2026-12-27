@@ -1,0 +1,18 @@
+{
+  "version": "0.1.1",
+  "date": "2026-12-27",
+  "minimum": "0.0.0",
+  "notes": {
+    "es": "Git, versiones de cada archivo por días y vista previa de proyectos. Visor de Markdown y de SVG. Al cerrar sin guardar se ven los cambios y queda una copia. Aviso de versiones nuevas.",
+    "en": "Git, versions of each file by day and project preview. Markdown and SVG viewers. Closing without saving shows the changes and keeps a copy. Notice of new versions."
+  },
+  "url": "https://github.com/Designer-9090/Clomiusam#clomiusam-nano",
+  "downloads": {
+    "x64": "https://github.com/Designer-9090/Clomiusam/raw/main/nano/ClomiusamNano-0.1.1-x64.exe",
+    "arm64": "https://github.com/Designer-9090/Clomiusam/raw/main/nano/ClomiusamNano-0.1.1-arm64.exe"
+  },
+  "sha256": {
+    "x64": "af7a80bcc4769de03e379e03df9f186d06f9e87c28bd67cae955ae0f9717a83e",
+    "arm64": "5e3bbd0ea9aede02b41f105e84676cce2b2ad76e108a4de3c314e7ad253729a4"
+  }
+}
