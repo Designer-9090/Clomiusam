@@ -1,18 +1,18 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "date": "2026-12-27",
   "minimum": "0.0.0",
   "notes": {
-    "es": "Elimina archivos y carpetas desde el explorador, con el botón derecho o Supr. Nano pregunta antes y van a la Papelera de Windows. Si había cambios sin guardar, queda una copia en Versiones.",
-    "en": "Delete files and folders from the explorer, with a right click or the Delete key. Nano asks first, and they go to the Windows Recycle Bin. Unsaved changes are kept as a copy in Versions."
+    "es": "Botón Actualizar: Nano descarga la versión nueva, la comprueba y la pone en su sitio, sin más copias del programa y sin cambiar tus accesos directos. Desde la 0.1.2 o anteriores hay que cambiar el archivo a mano por última vez.",
+    "en": "Update button: Nano downloads the new version, checks it and puts it in place, with no extra copies and the same shortcuts. From 0.1.2 or earlier, replace the file by hand one last time."
   },
   "url": "https://github.com/Designer-9090/Clomiusam#clomiusam-nano",
   "downloads": {
-    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.2-x64.exe",
-    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.2-arm64.exe"
+    "x64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.3-x64.exe",
+    "arm64": "https://github.com/Designer-9090/Clomiusam/releases/download/Nano/ClomiusamNano-0.1.3-arm64.exe"
   },
   "sha256": {
-    "x64": "5a79996f56ee53c2da69d2f52c3f12ba4ef0c8d52c8198d8c12af63385e0702c",
-    "arm64": "54611c6dab07bfb85cc9980aa82773f6234fe228be58a5460071335ff4a5c166"
+    "x64": "31086432264a64ec45dd305b944ffe049999a0b9c31ae070e84d8f2cbf202203",
+    "arm64": "677fc2652b74bd51e1d591149f6d88e694c7fe81edf69bea8cc5a7842f097f52"
   }
 }
